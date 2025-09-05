@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="pt-br">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>UP! – Potencialize seu conhecimento</title>
+  <link rel="stylesheet" href="styles.css" />
+  <meta name="description" content="Suplemento UP! – memória avançada, foco absoluto e energia limpa por R$70,00." />
+</head>
+<body>
+  <!-- Barra superior -->
+  <header class="topbar">
+    <div class="container">
+      <a class="brand" href="#top" aria-label="UP! Início">
+        <img src="img/cerebro-3d-removebg-preview.png" alt="Logo UP!" />
+      </a>
+      <nav class="nav">
+        <a href="#beneficios">Benefícios</a>
+        <a href="#comparativo">Comparativo</a>
+        <a class="btn-ghost" href="#contato">Entre em contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO: tela cheia -->
+  <main id="top" class="hero">
+    <div class="glow glow-top"></div>
+    <div class="glow glow-bottom"></div>
+
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <span class="pill">Lançamento</span>
+        <h1>UP! <span>Potencialize seu conhecimento</span></h1>
+        <p class="subtitle">Memória, foco e energia limpa em cápsulas.</p>
+
+        <div class="price-row">
+          <div class="price">
+            <span class="small">por apenas</span>
+            <strong>R$ 70,00</strong>
+          </div>
+          <a href="#contato" class="btn-primary">Quero o meu</a>
+        </div>
+        <p class="note">Suplemento alimentar – 60 cápsulas de 450mg</p>
+      </div>
+
+      <figure class="product-card" aria-label="Embalagem do UP!">
+        <img class="product-img"
+             src="img/WhatsApp_Image_2025-09-02_at_11.23.29-removebg-preview (1).png"
+             alt="Frasco do suplemento UP! com cápsulas amarelas" />
+      </figure>
+    </div>
+  </main>
+
+  <!-- Seção Features -->
+  <section class="features">
+    <div class="container">
+      <header class="sec-head">
+        <h2>Seu cérebro no modo <span>PRO</span></h2>
+        <p>O combo ideal para estudar, trabalhar e render mais todos os dias.</p>
+      </header>
+
+      <ul class="feature-list">
+        <li>
+          <h3>Memória avançada</h3>
+          <p>nunca mais esqueça uma informação</p>
+        </li>
+        <li>
+          <h3>Foco absoluto</h3>
+          <p>trabalhe, estude e resolva problemas com clareza</p>
+        </li>
+        <li>
+          <h3>Reforço cerebral completo</h3>
+          <p>com vitaminas essenciais para performance e bem-estar</p>
+        </li>
+        <li>
+          <h3>Energia limpa</h3>
+          <p>sem picos de açúcar ou cafeína</p>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- Benefícios (texto) -->
+  <section id="beneficios" class="benefits">
+    <div class="container">
+      <header class="sec-head">
+        <h2>Por que o <span>UP!</span> funciona</h2>
+      </header>
+      <div class="benefit-grid">
+        <article>
+          <h3>Fórmula pensada para performance</h3>
+          <p>Atua em três frentes: memória (retenção e recall), atenção (foco sem ansiedade) e energia sustentável ao longo do dia.</p>
+        </article>
+        <article>
+          <h3>Rotina simples</h3>
+          <p>2 cápsulas ao dia com água. Sem açúcar, sem cafeína e sem “crash”.</p>
+        </article>
+        <article>
+          <h3>Resultados consistentes</h3>
+          <p>Uso contínuo otimiza aprendizado, produtividade e clareza mental.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Comparativo cérebros -->
+  <section id="comparativo" class="brains">
+    <div class="container">
+      <header class="sec-head">
+        <h2>Veja a diferença</h2>
+      </header>
+
+      <div class="brains-grid">
+        <div class="brain-card">
+          <!-- Cérebro cinza (SVG embutido) -->
+          <div class="brain-svg gray" aria-hidden="true">
+            <!-- simples ilustração -->
+           <img src="img/Design_sem_nome-removebg-preview.png" alt="">
+          </div>
+          <h3>Pessoas sem tomar UP</h3>
+        </div>
+
+        <div class="brain-card">
+          <!-- Cérebro com cores UP (SVG) -->
+          <div class="brain-svg colorful" aria-hidden="true">
+            <img src="img/cerebro-3d-removebg-preview.png" alt="">
+           
+        
+          </div>
+          <h3>Depois de tomar UP</h3>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA + rodapé -->
+  <section id="contato" class="cta">
+    <div class="container">
+      <p class="lead">Fale agora com nossa equipe</p>
+      <a class="btn-primary big" href="mailto:contato@seusite.com?subject=Quero%20o%20UP">Entre em contato</a>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container footer-grid">
+      <p>© <span id="year"></span> UP! Suplemento. Todos os direitos reservados.</p>
+      <nav>
+        <a href="#top">Início</a>
+        <a href="#beneficios">Benefícios</a>
+        <a href="#comparativo">Comparativo</a>
+      </nav>
+    </div>
+  </footer>
+
+  <script>
+    // ano automático
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
